@@ -6,7 +6,7 @@ Mankato, MN · Bilingual: French & English · Certification: Administrative Huma
 
 I'm a Human Resources Management graduate who founded and grew my own business, Maison Namour, where I recruited, hired, and trained my first employee. I'm interested in HR compliance, onboarding, and employee engagement. Below are four projects that show my work in training, strategic HR, employment law, and recruitment.
 
-📧 [Marianedjako1@gmail.com](mailto:Marianedjako1@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/your-profile/)
+📧 [Marianedjako1@gmail.com](mailto:Marianedjako1@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mariane-djako-86252634a)
 
 ---
 
